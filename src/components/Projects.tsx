@@ -11,7 +11,7 @@ const Projects = () => {
       image: "/images/skill-platform.png",
       technologies: ["MongoDB", "Express", "React", "Node.js"],
       liveUrl: "#",
-      githubUrl: "https://github.com/JhansiSuvarchala/internship-platform"
+      githubUrl: "https://github.com/pavansai1111/internship-platform"
     },
     {
       title: "Cute Puppies Blog🐾🦴",
@@ -26,8 +26,8 @@ const Projects = () => {
       description: "Python-based system that uses AI models to automatically screen and rank candidate resumes.",
       image: "https://madgicaltechdom.com/wp-content/uploads/2024/04/How-AI-Helps-Filter-Resumes-According-to-Job-Descriptions.jpeg",
       technologies: ["Python", "AI", "NLP", "Ranking Algorithms"],
-      liveUrl: "https://resume-ranking-jhansi.streamlit.app/",
-      githubUrl: "https://github.com/JhansiSuvarchala/resume_ranking"
+      liveUrl: "https://resumeranking-kdogm3gqk9awfdfrxhgtzg.streamlit.app/",
+      githubUrl: "https://github.com/pavansai1111/Resume_Ranking"
     }
   ];
 

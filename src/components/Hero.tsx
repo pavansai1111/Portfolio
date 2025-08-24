@@ -7,7 +7,7 @@ const Hero = () => {
   };
 
   // URL to your uploaded resume (adjust path if needed)
-  const resumeUrl = "/Jhansi_Suvarchala_Resume.pdf";
+  const resumeUrl = "/Pavan_Sai_Resume.pdf";
 
   return (
     <section className="min-h-screen flex items-center justify-center bg-gradient-to-br from-blue-50 via-indigo-50 to-purple-50 px-4 pt-16">
@@ -18,7 +18,7 @@ const Hero = () => {
           <div className="relative mb-8 flex justify-center">
             <div className="relative">
               <img
-                src="/images/pic.jpg"
+                src="/images/pavan.jpg"
                 alt="Profile"
                 className="w-56 h-56 rounded-full shadow-2xl border-4 border-white ring-4 ring-blue-100 object-cover transform transition duration-300 hover:scale-105 mx-auto"
               />
@@ -27,7 +27,7 @@ const Hero = () => {
           </div>
           
           <h1 className="text-6xl md:text-7xl font-bold bg-gradient-to-r from-gray-800 via-blue-800 to-purple-800 bg-clip-text text-transparent mb-6 leading-tight">
-            Jhansi Suvarchala
+            Pavan Sai
           </h1>
           
           <div className="relative">
@@ -63,7 +63,7 @@ const Hero = () => {
         
         <div className="flex justify-center gap-8 mb-16 animate-fade-in">
           <a 
-            href="https://github.com/JhansiSuvarchala" 
+            href="https://github.com/pavansai1111/" 
             target="_blank" 
             rel="noopener noreferrer"
             className="text-gray-600 hover:text-blue-600 transition-all duration-300 hover:scale-110"
@@ -71,7 +71,7 @@ const Hero = () => {
             <Github className="h-8 w-8" />
           </a>
           <a 
-            href="https://www.linkedin.com/in/jhansi-suvarchala-498019262/" 
+            href="https://www.linkedin.com/in/pavan-sai-kakumanu-57b419290/" 
             target="_blank" 
             rel="noopener noreferrer"
             className="text-gray-600 hover:text-blue-600 transition-all duration-300 hover:scale-110"
@@ -79,7 +79,7 @@ const Hero = () => {
             <Linkedin className="h-8 w-8" />
           </a>
           <a 
-            href="mailto:jhansijanu22k@gmail.com"
+            href="mailto:221fa04142@gmail.com"
             className="text-gray-600 hover:text-blue-600 transition-all duration-300 hover:scale-110"
           >
             <Mail className="h-8 w-8" />

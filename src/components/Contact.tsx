@@ -35,14 +35,14 @@ const Contact = () => {
     {
       icon: Mail,
       label: "Email",
-      value: "jhansijanu22k@gmail.com",
-      link: "mailto:jhansijanu22k@gmail.com"
+      value: "221fa04142@gmail.com",
+      link: "mailto:221fa04142@gmail.com"
     },
     {
       icon: Phone,
       label: "Phone",
-      value: "+91 9989769853",
-      link: "tel:+9989769853"
+      value: "+91 8885577495",
+      link: "tel:+8885577495"
     },
     {
       icon: MapPin,
